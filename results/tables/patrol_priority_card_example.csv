@@ -1,0 +1,18 @@
+﻿大樓代號,原始編號,當下電表讀值,高耗電警戒線,系統狀態判讀,建議處置,未來3小時超標風險,事後真實核對
+Anne,Bull_office_Anne,22 kWh,25 kWh,正常運作（占警戒線 88%）,照常監控,3.2%,正常未超標
+Chantel,Bull_office_Chantel,147 kWh,164 kWh,正常運作（占警戒線 90%）,照常監控,3.2%,正常未超標
+Claudia,Bull_office_Claudia,35 kWh,36 kWh,正常運作（占警戒線 97%）,照常監控,6.0%,正常未超標
+Debbie,Bull_office_Debbie,37 kWh,49 kWh,正常運作（占警戒線 76%）,照常監控,0.2%,正常未超標
+Efren,Bull_office_Efren,79 kWh,87 kWh,正常運作（占警戒線 91%）,照常監控,0.9%,正常未超標
+Ella,Bull_office_Ella,56 kWh,87 kWh,正常運作（占警戒線 64%）,照常監控,0.2%,正常未超標
+Hilton,Bull_office_Hilton,8 kWh,8 kWh,正常運作（占警戒線 100%）,優先巡查 ★,71.7%,誤報（未來3h最高 7 kWh，未超標）
+Ivette,Bull_office_Ivette,27 kWh,31 kWh,正常運作（占警戒線 87%）,優先巡查 ★,37.8%,命中（未來3h最高 33 kWh > 警戒 31）
+Lilla,Bull_office_Lilla,545 kWh,571 kWh,正常運作（占警戒線 95%）,照常監控,1.7%,正常未超標
+Mai,Bull_office_Mai,0 kWh,10 kWh,0 kWh（長期連續歸零）,請人工確認停用或斷線,無法計算,電表持續離線無讀值
+Marco,Bull_office_Marco,72 kWh,81 kWh,正常運作（占警戒線 89%）,優先巡查 ★,31.9%,命中（未來3h最高 82 kWh > 警戒 81）
+Myron,Bull_office_Myron,92 kWh,84 kWh,已超警戒線（>84 kWh）,現場查核空調/需量,超標告警中,當下已處於高耗電狀態
+Nicolas,Bull_office_Nicolas,—,26 kWh,資料缺漏,請人工確認,無法計算,缺漏時段不自動推估
+Rob,Bull_office_Rob,366 kWh,399 kWh,正常運作（占警戒線 92%）,照常監控,0.4%,正常未超標
+Sally,Bull_office_Sally,102 kWh,135 kWh,正常運作（占警戒線 76%）,照常監控,0.3%,正常未超標
+Trevor,Bull_office_Trevor,66 kWh,73 kWh,正常運作（占警戒線 90%）,照常監控,4.0%,正常未超標
+Yvonne,Bull_office_Yvonne,228 kWh,241 kWh,正常運作（占警戒線 95%）,照常監控,0.7%,正常未超標

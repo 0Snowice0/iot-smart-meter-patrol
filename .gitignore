@@ -1,0 +1,19 @@
+# Python 虛擬環境與快取
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# 暫存與大型可再生檔案（data/raw/ 已保留原始子集，執行 run_all.py 會自動重新產生 processed/）
+data/full_cache/
+data/processed/
+
+# 簡報與個人講稿
+*.pptx
+*.docx
+
+# 作業系統暫存檔
+.DS_Store
+Thumbs.db
+desktop.ini

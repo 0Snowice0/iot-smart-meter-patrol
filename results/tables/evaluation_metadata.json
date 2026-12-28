@@ -1,0 +1,12 @@
+{
+  "random_ap_baseline": 0.056,
+  "ap_diff_gbr_vs_rule_ci95": [
+    0.393,
+    0.435
+  ],
+  "n_test_eval_hours": 5786,
+  "total_test_surge_events": 4703,
+  "example_timestamp": "2017-05-26 14:00",
+  "example_outdoor_temp_c": 30.0,
+  "best_gbr_threshold": 0.32
+}
